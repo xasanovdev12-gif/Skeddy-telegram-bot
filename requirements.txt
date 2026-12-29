@@ -1,2 +1,2 @@
-python-telegram-bot
-dateparser
+python-telegram-bot[job-queue]>=21.0,<23.0
+dateparser>=1.2,<2.0
